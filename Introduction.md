@@ -1,5 +1,3 @@
-# Introduction
-
 Streetcar is a Discord bot cloned from Dragory's Zeppelin, a moderation bot for Discord, designed with large servers and reliability in mind. Zeppelin was made to have high performance, and be a highly customizable server bot. The freely hosted version of Streetcar is private and closed-source and only added on specific servers that are eligible. Zeppelin itself is open-source, but its code does not work out of the box.
 
 ## Main Features
