@@ -1,3 +1,6 @@
 ## General
 ### [Home](home)
-### [Setting Up Streetcar](Setting-Up-Streetcar)
+### [Setting up Streetcar](Setting-up-Streetcar)
+
+## Configuration
+### [
