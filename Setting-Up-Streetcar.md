@@ -7,4 +7,4 @@ If accepted, you will be given the User role, and in the instructions channel, t
 
 ## Configuration
 
-All Streetcar configuration is done through the dashboard by editing a YAML config file. By default, only the server owner has access to this, but they can give other users access as they see fit. See [Configuration format]() for more details.
+All Streetcar configuration is done through the dashboard by editing a YAML config file. By default, only the server owner has access to this, but they can give other users access as they see fit. See [Configuration format](Configuration-format) for more details.
