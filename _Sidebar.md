@@ -1,2 +1,2 @@
 # General
-[Home](home)
+## [Home](home)
