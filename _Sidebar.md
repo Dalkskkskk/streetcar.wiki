@@ -1,3 +1,5 @@
+~~when you hate zeppelin's docs so you make your own for your selfhost~~
+
 ## General
 ### [Home](home)
 ### [Setting up Streetcar](Setting-up-Streetcar)
