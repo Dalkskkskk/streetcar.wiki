@@ -1,4 +1,4 @@
-![Streetcar](https://cdn.discordapp.com/attachments/1027968645160255519/1092197295841353828/spaces_jo1KHRHzUACXMR2Csb92_uploads_amIp0DUOJMxRtwE73CPi_download.webp)
+![Streetcar](https://cdn.discordapp.com/avatars/1027548873863987261/85511fadaf0c955cabd247d6091c24c7.png?size=2048)
 ## General
 ### [Home](home)
 ### [Setting up Streetcar](Setting-up-Streetcar)
