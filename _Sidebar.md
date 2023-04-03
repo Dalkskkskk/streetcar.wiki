@@ -2,5 +2,6 @@
 ### [Home](home)
 ### [Setting up Streetcar](Setting-up-Streetcar)
 
-## Configuration
-### [
+## Plugins
+### [Auto-delete](Auto-delete)
+### [Auto-reactions](Auto-reactions)
