@@ -5,3 +5,4 @@
 ## Plugins
 ### [Auto-delete](Auto-delete)
 ### [Auto-reactions](Auto-reactions)
+### [Automod](automod)
