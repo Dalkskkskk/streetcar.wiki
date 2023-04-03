@@ -9,3 +9,4 @@ Allows specifying automated actions in response to triggers. Example use cases i
 | `!antiraid` | Displays what level the antiraid is at. | `can_view_antiraid` | `!antiraid` |
 | `!antiraid clear / !antiraid reset / !antiraid none / !antiraid off` | Turns antiraid off | `can_set_antiraid` | `!antiraid clear` |
 
+## Configuration options
