@@ -1,0 +1,32 @@
+Plugin name: `auto-delete`
+
+Automatically deletes messages from a channel after a delay
+
+## Configuration options
+| Option | Description | Type | Default |
+|--------|-------------|------|---------|
+| enabled | If auto-delete is enabled or not | boolean | `false`
+| delay | How long it will take to delete the message | delay | `5s` |
+
+## Example configuration
+```yaml
+auto_delete:
+  config:
+    enabled: false
+    delay: 5s
+  overrides:
+    - channel: "109672661671505920" #channel id
+      config:
+        enabled: true
+        delay: 5s
+    - level: '>=50' #mods are not affected as its disabled for them
+      config:
+        enabled: false
+```
+## Default configuration
+```yaml
+auto_delete:
+  config:
+    enabled: false
+    delay: 5s
+```
