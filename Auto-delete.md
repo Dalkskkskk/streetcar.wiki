@@ -24,6 +24,7 @@ auto_delete:
         enabled: false
 ```
 ## Default configuration
+To enable this plugin with default configuration, add `auto_delete: {}` to the plugins list in config
 ```yaml
 auto_delete:
   config:
