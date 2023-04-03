@@ -64,3 +64,23 @@ Litterly any message sent on the server.
 | match_nicknames | If you want it to censor nicknames (It will only work once someone sends a message) | boolean |
 | match_custom_status | If you want it to censor custom statuses (It will only work once someone sends a message) | boolean |
 
+### match_invites
+| Option | Description | Type |
+|--------|-------------|------|
+| include_guilds | Guilds to censor | list |
+| exclude_guilds | Guilds to not censor | list |
+| include_invite_codes | Certain invite codes to censor, i.e. discord-api | list |
+| exclude_invite_codes | Certain invite codes to not censor, i.e. discord-api | list |
+| allow_group_dm_invites | If you want to censor Group Invites. If you don´t know what group invites are, look at [this discord article](https://support.discord.com/hc/en-us/articles/360004851252-Instant-Invite-102-Group-Invites) | boolean
+| match_messages | If you want it to censor messages | boolean |
+| match_embeds | If you want it to censor embeds. | boolean |
+| match_visable_names | If you want it to censor visable names (It will only work once someone sends a message) | boolean |
+| match_usernames | If you want it to censor usernames (It will only work once someone sends a message) | boolean |
+| match_nicknames | If you want it to censor nicknames (It will only work once someone sends a message) | boolean |
+| match_custom_status | If you want it to censor custom statuses (It will only work once someone sends a message) | boolean |
+
+### match_links
+| Option | Description | Type |
+| include_domains | Domains to censor | list |
+| exclude_domains | Domains to not censor | list |
+| include_subdomains | If you want to include subdomains, i.e.
