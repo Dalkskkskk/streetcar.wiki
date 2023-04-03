@@ -51,3 +51,16 @@ Litterly any message sent on the server.
 | match_custom_status | If you want it to censor custom statuses (It will only work once someone sends a message) | boolean |
 
 ### match_regex
+| Option | Description | Type |
+|--------|-------------|------|
+| patterns | Regex patterns to look out for | list |
+| case_sensitive | If the rule is case_sensitive | boolean |
+| normalize | Note from the Streetcar team: we dont know what this does, just set it as true | boolean |
+| strip_markdown | Does it ignore markdown? | boolean |
+| match_messages | If you want it to censor messages | boolean |
+| match_embeds | If you want it to censor embeds. | boolean |
+| match_visable_names | If you want it to censor visable names (It will only work once someone sends a message) | boolean |
+| match_usernames | If you want it to censor usernames (It will only work once someone sends a message) | boolean |
+| match_nicknames | If you want it to censor nicknames (It will only work once someone sends a message) | boolean |
+| match_custom_status | If you want it to censor custom statuses (It will only work once someone sends a message) | boolean |
+
