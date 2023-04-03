@@ -81,6 +81,12 @@ Litterly any message sent on the server.
 
 ### match_links
 | Option | Description | Type |
+|--------|-------------|------|
 | include_domains | Domains to censor | list |
 | exclude_domains | Domains to not censor | list |
-| include_subdomains | If you want to include subdomains, i.e.
+| include_subdomains | If you want to include subdomains, i.e. subdomain.example.com | boolean |
+| include_words | Words in domains and links that you want to censor | list |
+| exclude_words | Words in domains and links that you don't want to censor | list |
+| include_regex | Regex in domains and links that you want want to censor | list |
+| exclude_regex | Regex in domains and links that you don't want to censor | list |
+| phisherman | For more information, see the [phisherman plugin](phisherman) | dict |
