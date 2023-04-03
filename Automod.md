@@ -1,4 +1,4 @@
-Name in config: `automod
+Name in config: `automod`
 
 Allows specifying automated actions in response to triggers. Example use cases include word filtering and spam prevention.
 
