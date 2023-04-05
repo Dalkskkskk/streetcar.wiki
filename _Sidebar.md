@@ -2,6 +2,16 @@
 ### [Home](home)
 ### [Setting up Streetcar](Setting-up-Streetcar)
 
+## Configuration
+### [Configuration format](configuration-format)
+### [Plugin configuration](plugin-configuration)
+### [Permissions](permissions)
+
+## Setup guides
+### [Logs](logs-setup)
+### [Moderation](moderation)
+### [Counters](counters-setup)
+
 ## Plugins
 ### [Auto-delete](Auto-delete)
 ### [Auto-reactions](Auto-reactions)
@@ -17,6 +27,20 @@
 ### [Phisherman](phisherman)
 ### [Pingable roles](pingable-roles)
 ### [Post](post)
+### [Reminders](reminders)
+### [Role buttons](role-buttons)
+### [Self-grantable roles](self-grantable-roles)
+### [Slowmode](slowmode)
+### [Starboard](starboard)
+### [Tags](tags)
+### [Time and date](time-and-date)
+### [Utility](utility)
+### [Welcome message](welcome-message)
+
+## Legacy plugins
+### [Censor](censor)
+### [Reaction roles](reaction-roles)
+### [Spam](spam)
 
 
 ~~when you hate zeppelin's docs so you make your own for your selfhost~~
