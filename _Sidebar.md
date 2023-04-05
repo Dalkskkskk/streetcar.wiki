@@ -4,7 +4,7 @@
 
 ## Configuration
 ### [Configuration format](configuration-format)
-### [Success and error emojis](Success and error emojis)
+### [Success and error emojis](success-and=error-emojis)
 ### [Permissions](permissions)
 ### [Plugin configuration](plugin-configuration)
 
