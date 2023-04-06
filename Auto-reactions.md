@@ -4,13 +4,13 @@ Allows setting up automatic reactions to all new messages on a channel
 ## Commands
 | Name | Description | Permission | Usage |
 |------|-------------|------------|-------|
-| `!auto_reactions <channel> <reactions...>` | Adds a auto-reaction to your server | `can_manage` | `!auto_reactions 629990160477585428 👍 👎` |
-| `!auto_reactions disable <channelId>` | Disables a auto-reaction in your server | `can_manage` | `!auto_reactions disable 629990160477585428` |
+| `!auto_reactions <channel> <reactions...>` | Adds auto-reactions to the specified channel | `can_manage` | `!auto_reactions 629990160477585428 👍 👎` OR `!auto_reactions #suggestions 👍 👎` |
+| `!auto_reactions disable <channelId>` | Removes auto-reactions in the specified channel | `can_manage` | `!auto_reactions disable 629990160477585428` OR `!auto_reactions disable #suggestions` |
 
 ## Configuration options
 | Option | Description | Type | Default |
 |--------|-------------|------|---------|
-| can_manage | Permission to add or disable auto-reactions in your server | boolean | `false` |
+| can_manage | Permission for `!auto_reactions`| boolean | `false` |
 
 ## Example (and default) configuration
 ```yaml
