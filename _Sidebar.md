@@ -3,9 +3,9 @@
 ### [Setting up Streetcar](Setting-up-Streetcar)
 
 ## Configuration
-### [Configuration format](configuration-format)
-### [Success and error emojis](success-and=error-emojis)
-### [Permissions](permissions)
+### [Configuration format](Configuration-format)
+### [Success and error emojis](Success-and-error-emojis)
+### [Permissions](Permissions)
 ### [Plugin configuration](plugin-configuration)
 
 ## Setup guides
