@@ -8,10 +8,10 @@
 ### [Permissions](Permissions)
 ### [Plugin configuration](plugin-configuration)
 
-## Setup guides
-### [Logs](logs-setup)
-### [Moderation](moderation)
-### [Counters](counters-setup)
+## Guides
+### [Onboarding](onboarding)
+### [Moderator quick reference](moderator-quick-reference)
+### [Case importing](case-importing)
 
 ## Plugins
 ### [Auto-delete](Auto-delete)
