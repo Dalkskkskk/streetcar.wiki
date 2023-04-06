@@ -9,7 +9,6 @@
 ### [Plugin configuration](plugin-configuration)
 
 ## Guides
-### [Onboarding](onboarding)
 ### [Moderator quick reference](moderator-quick-reference)
 ### [Case importing](case-importing)
 
