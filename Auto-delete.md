@@ -5,7 +5,7 @@ Automatically deletes messages from a channel after a delay
 ## Configuration options
 | Option | Description | Type | Default |
 |--------|-------------|------|---------|
-| enabled | If auto-delete is enabled or not | boolean | `false`
+| enabled | Whether if auto-delete is enabled | boolean | `false`
 | delay | How long it will take to delete the message | delay | `5s` |
 
 ## Example configuration
