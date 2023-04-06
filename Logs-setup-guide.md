@@ -12,6 +12,7 @@ These are the default logs that come with Streetcar.
 
 <details>
   <summary>Click here to see the example</summary>
+
 ```yaml
 plugins:
   logs:
