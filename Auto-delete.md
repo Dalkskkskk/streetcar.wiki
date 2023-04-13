@@ -3,6 +3,7 @@ Plugin name: `auto-delete`
 Automatically deletes messages from a channel after a delay
 
 ## Configuration options
+
 | Option | Description | Type | Default |
 |--------|-------------|------|---------|
 | enabled | Whether if auto-delete is enabled | boolean | `false`
