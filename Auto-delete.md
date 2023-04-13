@@ -1,7 +1,6 @@
 Plugin name: `auto-delete`
 
-Automatically deletes messages from a channel after a delay
-
+The anti-delete plugin allows you to make Streetcar delete any message sent to a specific channel.
 ## Configuration options
 
 | Option | Description | Type | Default |
