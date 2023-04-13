@@ -16,7 +16,7 @@ Allows specifying automated actions in response to triggers. Example use cases i
 | can_set_antiraid | Permission for `!antiraid <level>` and `!antiraid clear` | boolean | false |
 | can_view_antiraid | Permission for `!antiraid` | boolean | false |
 
-## Rules configuration options
+### `rules`
 | Option | Description | Type |
 |--------|-------------|------|
 | enabled | Whether if the rule is enabled | boolean |
@@ -26,13 +26,13 @@ Allows specifying automated actions in response to triggers. Example use cases i
 | triggers | A mapping for the triggers, that trigger this rule. | dict |
 | actions | A mapping for what Streetcar should do if a trigger is triggered. | dict |
 
-## Triggers
+### `triggers`
 These are the triggers for automod rules, and their options. You can set as much triggers in a automod rule as you want.
 
-### any_message
+#### `any_message`
 Any message sent on the server.
 
-### match_words
+#### `match_words`
 | Option | Description | Type |
 |--------|-------------|------|
 | words | A list of words to look out for | list |
@@ -49,7 +49,7 @@ Any message sent on the server.
 | match_nicknames | Whether if it censors nicknames (It will only work once someone sends a message) | boolean |
 | match_custom_status | Whether if it censors custom statuses (It will only work once someone sends a message) | boolean |
 
-### match_regex
+#### `match_regex`
 | Option | Description | Type |
 |--------|-------------|------|
 | patterns | A list of regex patterns to look out for | list |
@@ -62,7 +62,8 @@ Any message sent on the server.
 | match_usernames | Whether if it censors usernames (It will only work once someone sends a message) | boolean |
 | match_nicknames | Whether if it censors nicknames (It will only work once someone sends a message) | boolean |
 | match_custom_status | Whether if it censors custom statuses (It will only work once someone sends a message) | boolean |
-### match_invites
+
+#### `match_invites`
 | Option | Description | Type |
 |--------|-------------|------|
 | include_guilds | Guilds to censor | list |
@@ -77,7 +78,7 @@ Any message sent on the server.
 | match_nicknames | Whether if it censors nicknames (It will only work once someone sends a message) | boolean |
 | match_custom_status | Whether if it censors custom statuses (It will only work once someone sends a message) | boolean |
 
-### match_links
+#### `match_links`
 | Option | Description | Type |
 |--------|-------------|------|
 | include_domains | Domains to blacklist | list |
@@ -96,7 +97,7 @@ Any message sent on the server.
 | match_nicknames | Whether if it censors nicknames (It will only work once someone sends a message) | boolean |
 | match_custom_status | Whether if it censors custom statuses (It will only work once someone sends a message) | boolean |
 
-### match_attachment_type
+#### `match_attachment_type`
 | Option | Description | Type |
 |--------|-------------|------|
 | filetype_blacklist | The filetypes to blacklist, e.g. MP4 | list |
@@ -104,18 +105,31 @@ Any message sent on the server.
 | filetype_whitelist | The filetypes to whitelistlist, e.g. MP4 | list |
 | whitelist_enabled | Wheather the whitelist is enabled | boolean |
 
-### member_join
+#### `member_join`
 | Option | Description | Type |
 |--------|-------------|------|
 | only_new | Wheather to include only new users | boolean |
 | new_threshold | How long until a user is considered "not new" | time |
 
-### member_leave
+#### `member_leave`
 When a member leaves
 
-### role_added
+#### `role_added`
+Add the role(s) to lookout for beside this configuration option, for example:
+```yaml
+      role_added: [00000000000000]
+```
+You can also add multiple roles, just separate them by commas.
+
+
+#### `role_removed`
+Add the role(s) to lookout for beside this configuration option, for example:
+```yaml
+      role_removed: [00000000000000]
+```
+You can also add multiple roles, just separate them by commas.
+
+#### `message_spam`
 | Option | Description | Type |
 |--------|-------------|------|
-| role_added | List of roles to lookout for | list |
-
-### role_removed
+| amount | 
