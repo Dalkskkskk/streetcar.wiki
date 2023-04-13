@@ -5,8 +5,7 @@ Allows specifying automated actions in response to triggers. Example use cases i
 ## Commands
 | Name | Description | Permission | Usage |
 |------|-------------|------------|-------|
-| `!antiraid [level]` | Sets the anti-raid level | `can_set_antiraid` | `!antiraid high` |
-| `!antiraid` | Displays what level the antiraid is at. | `can_view_antiraid` | `!antiraid` |
+| `!antiraid [level]` | Sets the anti-raid level, if no level is specified, it will display what level anti-raid is at. | `can_set_antiraid` | `!antiraid high` OR `!antiraid` |
 | `!antiraid clear / !antiraid reset / !antiraid none / !antiraid off` | Turns antiraid off | `can_set_antiraid` | `!antiraid clear` |
 
 ## Configuration options
