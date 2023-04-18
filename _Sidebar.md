@@ -42,5 +42,7 @@
 ### [Reaction roles](reaction-roles)
 ### [Spam](spam)
 
+## Legal
+### [Privacy policy](Privacy-policy)
 
 ~~when you hate zeppelin's docs so you make your own for your selfhost~~
